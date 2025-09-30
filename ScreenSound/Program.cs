@@ -1,7 +1,7 @@
 ﻿string mensagemDeBoasVindas = "Boas vindas ao Screen Sound";
 
 
-void ExibirMensagemDeBoasVindas()
+void ExibirLogo()
 {
     Console.WriteLine(@"
 ░██████╗░█████╗░██████╗░███████╗███████╗███╗░░██╗  ░██████╗░█████╗░██╗░░░██╗███╗░░██╗██████╗░
@@ -16,6 +16,7 @@ void ExibirMensagemDeBoasVindas()
 
 void ExibirMenu()
 {
+    ExibirLogo();
     Console.WriteLine(@"Digite 1 para registrar uma banda");
     Console.WriteLine(@"Digite 2 para mostrar todas as bandas");
     Console.WriteLine(@"Digite 3 para avaliar uma banda");
@@ -28,14 +29,14 @@ void ExibirMenu()
 
     switch (opcaoEscolhidaNumerica)
     {
-        case 1: Console.WriteLine("Você escolheu a opção " + opcaoEscolhidaNumerica);
+        case 1: RegistrarBandas();
             break;
         case 2: Console.WriteLine("Você escolheu a opção " + opcaoEscolhidaNumerica);
             break;
         case 3: Console.WriteLine("Você escolheu a opção " + opcaoEscolhidaNumerica);
             break;
         case 4: Console.WriteLine("Você escolheu a opção " + opcaoEscolhidaNumerica);
-            break;
+            break; 
         case 5: Console.WriteLine("Você escolheu a opção " + opcaoEscolhidaNumerica);
             break;
         default: Console.WriteLine("Opção inválida, digite novamente");
@@ -46,6 +47,21 @@ void ExibirMenu()
 
 }
 
-ExibirMensagemDeBoasVindas();
+void RegistrarBandas()
+{
+    Console.Clear();
+    Console.WriteLine("Registro de bandas");
+    Console.Write("Digite o nome da banda que deseja registrar: ");
+    string nomeDaBanda = Console.ReadLine()!;
+    Console.Write($"A banda {nomeDaBanda} foi registrada com sucesso!");
+    Thread.Sleep(2000);
+
+    ExibirMenu();
+}
+
+
+
+ExibirLogo();
 ExibirMenu();
-// nesse codigo 
+
+// NESSE CÓDIGO, CRIAMOS UM REGISTRO SIMPLES DE BANDAS, ONDE O USUÁRIO PODE ESCOLHER OPÇÕES E REGISTRAR BANDAS.
