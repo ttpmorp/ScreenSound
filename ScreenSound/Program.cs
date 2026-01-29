@@ -141,7 +141,7 @@ void AvaliarUmaBanda()
 ExibirMenu();
 */
 #endregion
-
+/*
 #region SCREEN SOUND 02 - POO
 Musica musica1 = new Musica();
 musica1.Nome = "Numb";
@@ -165,4 +165,28 @@ Console.WriteLine($"Artista: {musica2.Artista}");
 
 musica1.ExibirFichaTecnica();
 musica2.ExibirFichaTecnica();
+#endregion
+*/
+
+#region SCREEN SOUND 03 - POO
+Album albumDoQueen = new Album();
+albumDoQueen.Nome = "A Night at the Opera";
+
+Musica musica1 = new Musica();
+musica1.Nome = "Bohemian Rhapsody";
+musica1.Duracao = 213;
+
+Musica musica2 = new Musica();
+musica2.Nome = "We Will Rock You";
+musica2.Duracao = 354;
+
+albumDoQueen.AdicionarMusica(musica1);
+albumDoQueen.AdicionarMusica(musica2);
+//albumDoQueen.ExibirInformacoes();
+
+Banda queen = new Banda();
+queen.Nome = "Queen";
+queen.AdicionarAlbum(queen);
+queen.ExibirDiscografia();
+
 #endregion
